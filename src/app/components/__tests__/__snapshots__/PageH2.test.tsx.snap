@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`PageH2 matches the snapshot 1`] = `
+<DocumentFragment>
+  <h2
+    class="text-2xl font-bold "
+  >
+    Heading Level 2
+  </h2>
+</DocumentFragment>
+`;

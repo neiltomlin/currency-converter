@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`SelectionSummary matches the snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <p
+      class="font-bold"
+    >
+      Your selections: 
+    </p>
+    <p>
+      Pound Sterling to US Dollar
+    </p>
+  </div>
+</DocumentFragment>
+`;

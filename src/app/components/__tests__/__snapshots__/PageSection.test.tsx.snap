@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`PageSection matches the snapshot 1`] = `
+<DocumentFragment>
+  <section
+    class="border border-foreground rounded-md p-4 mt-4 w-full min-w-100%"
+  >
+    <p>
+      Section content
+    </p>
+    <button>
+      Press me
+    </button>
+  </section>
+</DocumentFragment>
+`;

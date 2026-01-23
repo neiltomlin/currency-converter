@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ConversionRate matches the snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <p
+      class="font-bold"
+    >
+      Conversion rate:
+    </p>
+    <p>
+      <span
+        class="font-bold"
+      >
+        1
+      </span>
+      <span
+        class="text-xs"
+      >
+        GBP
+      </span>
+       =
+      <span
+        class="font-bold"
+      >
+         1.3456789
+      </span>
+      <span
+        class="text-xs"
+      >
+        USD
+      </span>
+    </p>
+  </div>
+</DocumentFragment>
+`;

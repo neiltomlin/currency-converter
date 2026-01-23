@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ConvertedValue matches the snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="border-1 border-t-blue-400 border-b-blue-400 border-l-0 border-r-0 p-1"
+  >
+    <p>
+      5
+      <span
+        class="text-xs"
+      >
+        GBP
+      </span>
+       =
+    </p>
+    <p
+      class="text-blue-900 dark:text-blue-400 text-6xl font-bold"
+    >
+      6.73
+      <span
+        class="text-4xl"
+      >
+        USD
+      </span>
+    </p>
+  </div>
+</DocumentFragment>
+`;

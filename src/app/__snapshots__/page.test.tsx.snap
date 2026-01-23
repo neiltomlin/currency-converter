@@ -1,0 +1,310 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Home matches the snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="flex ml-auto mr-auto mt-5 max-w-3xl pl-2 pr-2"
+  >
+    <main
+      class="w-full"
+    >
+      <h1
+        class="text-3xl font-bold "
+      >
+        Currency Converter
+      </h1>
+      <section
+        class="border border-foreground rounded-md p-4 mt-4 w-full min-w-100%"
+      >
+        <h2
+          class="text-2xl font-bold mb-4"
+        >
+          Overview
+        </h2>
+        <p
+          class="mb-4"
+        >
+          Solution developed by Neil Tomlin to demonstrate familiarity with React, Typescript and NextJS.
+        </p>
+        <table
+          class="border border-foreground border-rounded-md"
+        >
+          <thead
+            class="border border-foreground"
+          >
+            <tr>
+              <th
+                scope="col"
+              >
+                Decision
+              </th>
+              <th
+                scope="col"
+              >
+                Reasoning
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Use App Router
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Global currency list is likely fairly static so this suits the server side fetching to increase efficiency
+                  </li>
+                  <li>
+                    Encouraged by Vercel; more modern
+                  </li>
+                  <li>
+                    Use 
+                    <span
+                      class="font-mono"
+                    >
+                      "use client"
+                    </span>
+                     for the interactable converter component
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Use Tailwind CSS
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Utility-first approach promotes consistency and reduces context switching.
+                  </li>
+                  <li>
+                    Popular approach following Styled Components entering maintenance mode.
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Skip data safety checks
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Time constraints; I felt it better to focus on core functionality.
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Add tests
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Jest and React Testing Library is fast and well known and widely used
+                  </li>
+                  <li>
+                    Playwright
+                  </li>
+                  <li>
+                    I consider testing part of implementation of core functionality
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Skipped fetch library
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Avoided libraries like axios which would be useful at scale but I wanted to keep this light and use built-in NextJs functionality
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Ignored all currency edge cases
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Time constraints - the thousand separators, decimal marks and sub units etc. can be used to ensure all currencies can be converted but kept it simple and assumed base 100 currency like sterling
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr
+              class="dark:odd:bg-gray-900 dark:even:bg-gray-800 odd:bg-gray-100"
+            >
+              <td
+                class="p-1"
+              >
+                Ignored cryptos
+              </td>
+              <td
+                class="p-1"
+              >
+                <ul
+                  class="list-disc pl-4"
+                >
+                  <li>
+                    Time constraints - I expect that implementing this wouldn't demonsrate anything additional to fiat currency conversion
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <a
+          class="mt-6 font-bold inline-block bg-orange-600 text-white py-2 px-4 rounded hover:bg-orange-700 focus:bg-orange-700 transition-colors"
+          href="/converter"
+        >
+          View currency converter
+        </a>
+      </section>
+      <section
+        class="border border-foreground rounded-md p-4 mt-4 w-full min-w-100%"
+      >
+        <h2
+          class="text-2xl font-bold mb-4"
+        >
+          More Details
+        </h2>
+        <h3
+          class="text-lg font-semibold mt-4"
+        >
+          Assumptions
+        </h3>
+        <ul
+          class="list-disc mt-2 pl-4 max-w-xl"
+        >
+          <li
+            class="mt-2"
+          >
+            The response from currency endpoint won't change that often - NextJS App Router will cache the response and I set a revalidation time of 1hr but this could probably be higher
+          </li>
+        </ul>
+        <h3
+          class="text-lg font-semibold mt-4"
+        >
+          Enhancements
+        </h3>
+        <ul
+          class="list-disc mt-2 pl-4 max-w-xl"
+        >
+          <li
+            class="mt-2"
+          >
+            Update alternate from/to selections based on user input - e.g. if user has USD selected as the target currency and then selects USD as the from currency, we should swap the selections so that a user cannot trigger an invalid request
+          </li>
+          <li
+            class="mt-2"
+          >
+            Cover currency edge cases; thousands separator, subunits etc
+          </li>
+          <li
+            class="mt-2"
+          >
+            Handle long numbers in conversions
+          </li>
+          <li
+            class="mt-2"
+          >
+            Use the historical api to build a chart tracking the historical comparison
+          </li>
+          <li
+            class="mt-2"
+          >
+            Use mocks for testing playwright - currencies are dynamic
+          </li>
+          <li
+            class="mt-2"
+          >
+            bugfix - When the value is rounded to 0 the converted value is hidden e.g. COP to USD
+          </li>
+          <li
+            class="mt-2"
+          >
+            bugfix - Ensure the correct number of decimal places are shown e.g
+            <span
+              class="font-mono"
+            >
+              10.90
+            </span>
+             not 
+            <span
+              class="font-mono"
+            >
+              10.9
+            </span>
+          </li>
+          <li
+            class="mt-2"
+          >
+            Add missing unit tests for context, requests and utilities
+          </li>
+          <li
+            class="mt-2"
+          >
+            Improve accessibility on results - aria-live region
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</DocumentFragment>
+`;

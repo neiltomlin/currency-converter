@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`PageWrapper matches the snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="flex ml-auto mr-auto mt-5 max-w-3xl pl-2 pr-2"
+  >
+    <p>
+      Wrapper content
+    </p>
+    <button>
+      Press me
+    </button>
+  </div>
+</DocumentFragment>
+`;
